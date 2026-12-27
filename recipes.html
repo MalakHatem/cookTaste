@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Recipes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV: REPLACE YOUR OLD NAV WITH THIS -->
+  <nav class="menu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+
+      <li class="dropdown">
+        <a href="#" id="recipesToggle">Recipes ▾</a>
+        <ul class="dropdown-menu" aria-labelledby="recipesToggle">
+          <li><a href="#recipe1">Chicken Pasta</a></li>
+          <li><a href="#recipe2">Chocolate Cake</a></li>
+          <li><a href="#recipe3">Chicken Shawarma</a></li>
+          <li><a href="#recipe4">Molokhia</a></li>
+          <li><a href="#recipe5">Cheesecake</a></li>
+          <li><a href="#recipe6">Molten Cake</a></li>
+          <li><a href="#recipe7">Macarona Bechamel</a></li>
+          <li><a href="#recipe8">Pasta Flora</a></li>
+          <li><a href="#recipe9">Potato Wedges</a></li>
+          <li><a href="#recipe10">Cheese Pastries</a></li>
+        </ul>
+      </li>
+
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE CONTENT (your original content) -->
+  <h1>Cooking Recipes</h1>
+  <p>A collection of easy and quick recipes.</p>
+
+  <hr>
+
+  <h2 id="recipe1">Recipe 1: Chicken Pasta</h2>
+  <img src="https://thescranline.com/wp-content/uploads/2023/05/CHICKEN-ALFREDO-S-01.jpg" alt="Chicken Pasta" class="recipe-image">
+
+  <h3>Ingredients:</h3>
+  <ul>
+    <li>250g pasta</li>
+    <li>Chicken breast, cut into pieces</li>
+    <li>Chopped onion</li>
+    <li>1 tablespoon garlic</li>
+    <li>Cooking cream</li>
+  </ul>
+  <h3>Method:</h3>
+  <p>Boil the pasta. fry the onion and chicken, then add garlic and spices. Finally, add the cream and pasta.</p>
+  <button onclick="LikeRecipe('Chicken Pasta', true)">Like</button>
+  <button onclick="LikeRecipe('Chicken Pasta', false)">Dislike</button>
+  <hr>
+
+  <h2 id="recipe2">Recipe 2: Chocolate Cake</h2>
+  <img src="https://sallysbakingaddiction.com/wp-content/uploads/2013/04/triple-chocolate-cake-4.jpg" alt="Chocolate Cake" class="recipe-image">
+  <h3>Ingredients:</h3>
+  <ul>
+    <li>2 cups flour</li>
+    <li>1 cup sugar</li>
+    <li>3 eggs</li>
+    <li>Cocoa powder</li>
+    <li>Oil + milk</li>
+  </ul>
+  <h3>Method:</h3>
+  <p>Mix the dry ingredients, then add the wet ingredients. Bake for 30 minutes at 180°C.</p>
+  <button onclick="LikeRecipe('Chocolate Cake', true)">Like</button>
+  <button onclick="LikeRecipe('Chocolate Cake', false)">Dislike</button>
+  <hr>
+
+  <h2 id="recipe3">Recipe 3: Chicken Shawarma</h2>
+  <img src="https://rms-media-prod.generalmills.com/51185cec-b4c6-4fbd-965c-4fda7d85a30b.jpg" alt="Chicken Shawarma" class="recipe-image">
+  <h3>Ingredients:</h3>
+  <ul>
+    <li>Chicken slices</li>
+    <li>Yogurt</li>
+    <li>Shawarma spices</li>
+    <li>Lemon</li>
+  </ul>
+  <h3>Method:</h3>
+  <p>Marinate the chicken for one hour, then cook it in a hot pan until golden brown.</p>
+  <button onclick="LikeRecipe('Chicken Shawarma', true)">Like</button>
+  <button onclick="LikeRecipe('Chicken Shawarma', false)">Dislike</button>
+  <hr>
+
+  <h2 id="recipe4">Recipe 4: Molokhia</h2>
+  <img src="https://karabetian.com/wp-content/uploads/2024/02/Recipe-4-Molokhia-Photo-Option-2_Original-768x1024.jpg" alt="Molokhia" class="recipe-image">
+  <h3>Ingredients:</h3>
+  <ul>
+    <li>Molokhia leaves (finely chopped)</li>
+    <li>Chicken broth</li>
+    <li>Garlic</li>
+    <li>Coriander</li>
+    <li>Butter or ghee</li>
+    <li>Salt</li>
+  </ul>
+  <h3>Method:</h3>
+  <p>Heat the chicken broth, add the molokhia and stir until it melts, fry garlic and coriander in butter, add the garlic mix to the molokhia, then serve with rice.</p>
+  <button onclick="LikeRecipe('Molokhia', true)">Like</button>
+  <button onclick="LikeRecipe('Molokhia', false)">Dislike</button>
+  <hr>
+
+  <h2 id="recipe5">Recipe 5: Cheesecake</h2>
+  <img src="https://butternutbakeryblog.com/wp-content/uploads/2021/05/new-york-style-cheesecake-square.jpg" alt="Cheesecake" class="recipe-image">
+  <h3>Ingredients:</h3>
+  <ul>
+    <li>Crushed biscuits</li>
+    <li>Melted butter</li>
+    <li>Cream cheese</li>
+    <li>Whipping cream</li>
+    <li>Sugar</li>
+    <li>Vanilla</li>
+    <li>Topping (strawberry or caramel)</li>
+  </ul>
+  <h3>Method:</h3>
+  <p>Mix biscuits with butter, then press in a pan, then mix cream cheese, cream, sugar, and vanilla, then pour over the biscuit layer, then put in the fridge for a few hours, then add topping before serving.</p>
+  <button onclick="LikeRecipe('Cheesecake', true)">Like</button>
+  <button onclick="LikeRecipe('Cheesecake', false)">Dislike</button>
+  <hr>
+
+  <h2 id="recipe6">Recipe 6: Molten Cake</h2>
+  <img src="https://www.allrecipes.com/thmb/dfGgVmzpoHhrsLjxGBa_0rIWyq0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/276304lava-cakeKim-e03d3bc55516400e8d05b8d84b524b73.jpg" alt="Molten Chocolate Cake" class="recipe-image">
+  <h3>Ingredients:</h3>
+  <ul>
+    <li>Butter</li>
+    <li>Chocolate</li>
+    <li>Eggs</li>
+    <li>Sugar</li>
+    <li>Flour</li>
+  </ul>
+  <h3>Method:</h3>
+  <p>Melt chocolate and butter, then mix eggs and sugar, then add chocolate, then flour, then pour into small cups, then bake for 8–10 minutes, then inside should stay soft.</p>
+  <button onclick="LikeRecipe('Molten Cake', true)">Like</button>
+  <button onclick="LikeRecipe('Molten Cake', false)">Dislike</button>
+  <hr>
+
+  <h2 id="recipe7">Recipe 7: Macarona Bechamel</h2>
+  <img src="https://art.whisk.com/image/upload/fl_progressive,h_600,w_1200,c_fill/v1594336051/recipe/8b9a9c12f75443032bef5c5bdbb04245.jpg" alt="Macarona Bechamel" class="recipe-image">
+  <h3>Ingredients:</h3>
+  <ul>
+    <li>Pasta</li>
+    <li>Minced meat</li>
+    <li>Onion</li>
+    <li>Salt & pepper</li>
+    <li>Butter</li>
+    <li>Flour</li>
+    <li>Milk</li>
+  </ul>
+  <h3>Method:</h3>
+  <p>Cook the pasta, then cook minced meat with onion and spices, then make béchamel by melting butter, adding flour, then milk until thick, then mix pasta with some béchamel, then layer pasta, meat, then béchamel, then bake until golden.</p>
+  <button onclick="LikeRecipe('Macarona Bechamel', true)">Like</button>
+  <button onclick="LikeRecipe('Macarona Bechamel', false)">Dislike</button>
+  <hr>
+
+  <h2 id="recipe8">Recipe 8: Pasta Flora</h2>
+  <img src="https://www.mamazillafood.com/assets/images/pasta-flora/pasta-flora-main.jpg" alt="Jam Cake / Pasta Flora" class="recipe-image">
+  <h3>Ingredients:</h3>
+  <ul>
+    <li>Flour</li>
+    <li>Butter</li>
+    <li>Sugar</li>
+    <li>Eggs</li>
+    <li>Vanilla</li>
+    <li>Jam</li>
+  </ul>
+  <h3>Method:</h3>
+  <p>Mix butter and sugar, then add eggs and vanilla, then add flour and make a soft dough, then spread dough in a tray, then add jam on top, then put thin dough strips on top, then bake until golden.</p>
+  <button onclick="LikeRecipe('pasta Flora', true)">Like</button>
+  <button onclick="LikeRecipe('Pasta Flora', false)">Dislike</button>
+  <hr>
+
+  <h2 id="recipe9">Recipe 9: Potato Wedges</h2>
+  <img src="https://www.chocolatemoosey.com/wp-content/uploads/2017/10/Small-Batch-Pan-Fried-Potato-Wedges-photo-9937-480x270.jpg" alt="Potato Wedges" class="recipe-image">
+  <h3>Ingredients:</h3>
+  <ul>
+    <li>Potato wedges</li>
+    <li>Oil</li>
+    <li>Salt & pepper</li>
+    <li>Paprika</li>
+    <li>Garlic powder</li>
+  </ul>
+  <h3>Method:</h3>
+  <p>Mix potatoes with oil and spices, then bake for 30–40 minutes, then serve crispy.</p>
+  <button onclick="LikeRecipe('Potato Wedges', true)">Like</button>
+  <button onclick="LikeRecipe('Potato Wedges', false)">Dislike</button>
+  <hr>
+
+  <h2 id="recipe10">Recipe 10: Cheese Pastries</h2>
+  <img src="https://www.giallozafferano.com/images/237-23771/tomino-cheese-in-a-puff-pastry-crust_1200x800.jpg" alt="Cheese Pastries" class="recipe-image">
+  <h3>Ingredients:</h3>
+  <ul>
+    <li>Dough</li>
+    <li>Cheese (mozzarella or any melting cheese)</li>
+    <li>Butter or egg wash</li>
+  </ul>
+  <h3>Method:</h3>
+  <p>Cut the dough into squares, then put cheese inside, then close the dough, then brush with butter or egg wash, then bake until golden.</p>
+  <button onclick="LikeRecipe('Cheese Pastries', true)">Like</button>
+  <button onclick="LikeRecipe('Cheese Pastries', false)">Dislike</button>
+
+  <script>
+    function LikeRecipe(recipeName, liked){
+      if (liked) {
+        alert("Thanks For You!");
+      } else {
+        alert("Thanks For Your Notes!");
+      }
+    }
+  </script>
+
+  <!-- Small JS to toggle dropdown on click and close on outside click -->
+  <script>
+    (function() {
+      const dropdown = document.querySelector('.menu .dropdown');
+      const toggle = document.getElementById('recipesToggle');
+
+      if (!dropdown || !toggle) return;
+
+      toggle.addEventListener('click', function(e) {
+        e.preventDefault();
+        dropdown.classList.toggle('open');
+      });
+
+      document.addEventListener('click', function(e) {
+        if (!dropdown.contains(e.target)) {
+          dropdown.classList.remove('open');
+        }
+      });
+
+      window.addEventListener('scroll', function() {
+        dropdown.classList.remove('open');
+      });
+    })();
+  </script>
+
+</body>
+</html>
